@@ -1,0 +1,30 @@
+{
+  "title": "Contact | MetadataRemover.Online",
+  "description": "Contact MetadataRemover.Online about an image result, a missing capability, privacy, or site use through the message form.",
+  "h1": "Contact MetadataRemover.Online",
+  "heroText": "Use the message form on this page to contact the independent owner of MetadataRemover.Online. Include enough detail for the issue to be understood, but do not attach a private image or sensitive information.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "image-result",
+      "title": "A result that looks wrong",
+      "body": "For an image result that seems incorrect, include the file format, the field the tool reported, and the result you expected. Describe the issue without sending a private image."
+    },
+    {
+      "id": "other-messages",
+      "title": "Feature, privacy, or site questions",
+      "body": "For a missing capability, explain the task you hoped to complete; for a privacy or deletion request, describe the request without including unnecessary personal data. Billing questions do not apply because the site does not take payment."
+    },
+    {
+      "id": "limits-of-support",
+      "title": "What support cannot do",
+      "body": "MetadataRemover.Online cannot inspect a file that you do not choose to share, recover data from your device, or provide professional privacy, security or legal advice. The site is independent and is not affiliated with brands it names."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact MetadataRemover.Online",
+    "url": "https://site.example/contact/"
+  }
+}

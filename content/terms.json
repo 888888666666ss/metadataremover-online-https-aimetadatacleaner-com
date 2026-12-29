@@ -1,0 +1,50 @@
+{
+  "title": "Terms of Use | MetadataRemover.Online",
+  "description": "Terms for using MetadataRemover.Online, including acceptable use, service limits, liability, and independent status.",
+  "h1": "Terms of use",
+  "heroText": "By using MetadataRemover.Online, you agree to use the image tool lawfully and to check whether its output meets your needs. The service is provided without a guarantee that every field or file will be handled as you expect.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site only for files you are allowed to process and for lawful purposes. You are responsible for keeping an appropriate original and reviewing any copy before relying on it.",
+      "items": [
+        {
+          "title": "Your files",
+          "body": "Do not use the tool to violate another person's rights or to process content unlawfully. You remain responsible for the images you choose and how you use the output."
+        },
+        {
+          "title": "Your decision",
+          "body": "Review the reported fields and test the downloaded copy in your intended workflow. The tool does not establish that a file is free of all metadata or suitable for every purpose."
+        }
+      ]
+    },
+    {
+      "id": "service-and-liability",
+      "title": "Service limits and liability",
+      "body": "The site is provided as available, without a promise of uninterrupted operation or a particular result. To the extent allowed by applicable law, MetadataRemover.Online disclaims implied warranties and is not liable for indirect or consequential loss arising from use of the site.",
+      "items": [
+        {
+          "title": "Stopping access",
+          "body": "The owner may limit or end access where needed to protect the site, comply with law, or address misuse."
+        },
+        {
+          "title": "Independent status",
+          "body": "MetadataRemover.Online is an independent site and is not affiliated with, sponsored by, or endorsed by brands it names."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-contact",
+      "title": "Questions about these terms",
+      "body": "If you have a question about these terms, use the [contact form](/contact/). These terms do not remove rights that cannot legally be excluded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use | MetadataRemover.Online",
+    "url": "https://site.example/terms/"
+  }
+}

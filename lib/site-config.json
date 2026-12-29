@@ -1,0 +1,420 @@
+{
+  "title": "Metadata Remover for Images | MetadataRemover.Online",
+  "description": "Check image privacy metadata, create a cleaned copy in your browser, and keep the original unchanged. Supported formats and limits are stated clearly.",
+  "brandName": "MetadataRemover.Online",
+  "domain": "metadataremover-online-https-aimetadatacleaner-com.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Metadata Remover for Images | MetadataRemover.Online",
+    "description": "Check image privacy metadata and make a cleaned copy in your browser. Your original file stays unchanged; review the fields before sharing.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Metadata Remover",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "463f3e7a47899068f26be3eab0cd0196ddc9db82ccaad0463dca2a14d6a43c83",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:669e53e2f74c2cf0423ff69b7e41a42efc8c71fb8fb233002c615662e00d9de6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact | MetadataRemover.Online",
+    "description": "Contact MetadataRemover.Online about an image result, a missing capability, privacy, or site use through the message form.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact | MetadataRemover.Online",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:47cef72f615b8535dcdeab47ef2601c59e5fcabb119d4babc98b69e495eeb6af",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | MetadataRemover.Online",
+    "description": "Learn how MetadataRemover.Online handles selected images, site measurements, retention, and privacy requests.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy | MetadataRemover.Online",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:664d87d7262bd85cfec41fc1a90ccac8f5c831f23991a36fd9eccc1ff021ade9",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use | MetadataRemover.Online",
+    "description": "Terms for using MetadataRemover.Online, including acceptable use, service limits, liability, and independent status.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use | MetadataRemover.Online",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:60c11e68162afe2abb2b2e84509d209430f94f2e8c233d5c610417e81fc54e1f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice | MetadataRemover.Online",
+    "description": "See what cookies MetadataRemover.Online uses, why essential cookies may be needed, and how to clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Notice | MetadataRemover.Online",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:e89b0d7f199a6e81c8cb69cdaa29375b58df1472f2c25b0e64134f337fbf6d85",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Metadata Remover",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#101820",
+  "surface": "#1c2933",
+  "text": "#f4f7fa",
+  "accent": "#2458a6",
+  "font": "Inter, Arial, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    ""
+  ],
+  "typeScale": 1.22,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#101820",
+    "surface": "#1c2933",
+    "text": "#f4f7fa",
+    "accent": "#2458a6",
+    "secondary": "#a9bed0",
+    "gradient": {
+      "angle": 180,
+      "from": "#122030",
+      "to": "#162b48"
+    },
+    "font": "Inter, Arial, sans-serif",
+    "headingFont": "Space Grotesk, Arial, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.85,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.7,
+      "distance": 0.5,
+      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your photo, minus location clues",
+    "lede": "Check readable privacy fields, then export a cleaned copy without changing your original."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "短标题紧贴工具，无附加导语"
+          },
+          {
+            "type": "tool",
+            "variant": "字段清单工作面；空态不展示结果；结果只来自实际文件",
+            "capability": "clean-image-metadata"
+          },
+          {
+            "type": "prose",
+            "source": "how-it-works"
+          },
+          {
+            "type": "prose",
+            "source": "privacy-limits"
+          },
+          {
+            "type": "prose",
+            "source": "use-it-carefully"
+          },
+          {
+            "type": "prose",
+            "source": "try-the-tool"
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "短标题紧贴工具，无附加导语"
+            },
+            {
+              "type": "tool",
+              "variant": "字段清单工作面；空态不展示结果；结果只来自实际文件",
+              "capability": "clean-image-metadata"
+            },
+            {
+              "type": "prose",
+              "source": "how-it-works"
+            },
+            {
+              "type": "prose",
+              "source": "privacy-limits"
+            },
+            {
+              "type": "prose",
+              "source": "use-it-carefully"
+            },
+            {
+              "type": "prose",
+              "source": "try-the-tool"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "clean-image-metadata",
+    "title": "Clean image metadata",
+    "jtbd": "在浏览器读取单张图片中实际可解析的隐私元数据字段；仅对实现并通过逐格式测试的编码路径清理、重新打开并复检后导出新副本，原件不变；不处理 AI 标记、水印或内容凭证。",
+    "inputs": [
+      {
+        "id": "image",
+        "kind": "file",
+        "label": "Choose an image",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "single PNG photo up to 12 MB; only a verified adapter may be exposed"
+        }
+      }
+    ],
+    "output": {
+      "label": "Cleaned copy",
+      "description": "重新打开且复检成功后才提供独立下载副本；未支持或未验证格式明确报错。"
+    },
+    "acceptance": [
+      {
+        "id": "valid-png-clean-copy",
+        "given": {},
+        "expect": [
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "files": {
+          "image": {
+            "name": "small-photo.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5WQAAAAASUVORK5CYII="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "所选图片仅由浏览器处理，不上传；只对真实测试确认可清理和复检的字段报告完成。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "13a5532e202200d222b5f49dee2b80aa19f7e9d58a66f298db31bd8eb0c837cd",
+  "assetPlan": [],
+  "recipeCss": ":root{--background:#101820;--surface:#1C2933;--text:#F4F7FA;--accent:#2458A6;--secondary:#A9BED0;--on-accent:#FFFFFF;--line:#637887;--radius:12px}html,body{background:var(--background);color:var(--text);font-family:Inter,Arial,sans-serif}h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #A9BED0;outline-offset:3px}button:hover{filter:brightness(.9)}button:active{filter:brightness(.82)}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "clean-image-metadata"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Metadata Remover",
+        "href": "/"
+      },
+      {
+        "label": "Contact | MetadataRemover.Online",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy | MetadataRemover.Online",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use | MetadataRemover.Online",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Notice | MetadataRemover.Online",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Independent site run by its owner. Image metadata cleaning does not remove AI labels, watermarks, or content credentials."
+}

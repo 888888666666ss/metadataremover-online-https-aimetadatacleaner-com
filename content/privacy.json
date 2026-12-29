@@ -1,0 +1,50 @@
+{
+  "title": "Privacy Policy | MetadataRemover.Online",
+  "description": "Learn how MetadataRemover.Online handles selected images, site measurements, retention, and privacy requests.",
+  "h1": "Privacy policy",
+  "heroText": "This policy explains how MetadataRemover.Online handles information when you use the image tool or contact the site. The tool is designed to process the selected image in your browser, rather than upload it for processing.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "information-and-purpose",
+      "title": "Information used for the tool",
+      "body": "When you choose an image, your browser processes it to perform the requested inspection and create a copy. The image is handled for that task and is not kept by the site after it, unless you save a copy yourself.",
+      "items": [
+        {
+          "title": "Image content",
+          "body": "The selected file and its settings are used by the browser to perform the requested operation. Do not use the tool for content you are not permitted to process."
+        },
+        {
+          "title": "Messages",
+          "body": "If you write through the contact form, the information you enter is used to understand and respond to your message."
+        }
+      ]
+    },
+    {
+      "id": "processing-and-retention",
+      "title": "Processing and retention",
+      "body": "The browser is the processor for the selected image. The site does not retain that image after the request unless you save it. A downloaded copy is under your control once saved.",
+      "items": [
+        {
+          "title": "Site measurements",
+          "body": "The site may count aggregate page and interaction activity without identifying you or storing an identifier on your device. The image content is not part of those counts."
+        },
+        {
+          "title": "No tracking cookies",
+          "body": "The site uses no advertising or tracking cookies. Cookies needed for the page to work are limited to that purpose."
+        }
+      ]
+    },
+    {
+      "id": "your-requests",
+      "title": "Privacy requests",
+      "body": "For a privacy question or request, use the [contact form](/contact/) and describe what you want reviewed. Avoid including a private image or details that are not needed to understand the request."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy | MetadataRemover.Online",
+    "url": "https://site.example/privacy/"
+  }
+}

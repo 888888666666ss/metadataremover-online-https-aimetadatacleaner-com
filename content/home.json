@@ -1,0 +1,127 @@
+{
+  "title": "Metadata Remover for Images | MetadataRemover.Online",
+  "description": "Check image privacy metadata and make a cleaned copy in your browser. Your original file stays unchanged; review the fields before sharing.",
+  "h1": "Metadata remover for images",
+  "heroText": "Check a picture for visible metadata fields, then create a separate copy for sharing. The image is handled in your browser; the original file is not overwritten. Supported formats and removable fields depend on the verified tool build, so check the result rather than assuming every field is gone.",
+  "ctas": [
+    {
+      "label": "Choose an image to check",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Read the privacy limits",
+      "href": "/#privacy-limits",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the image check works",
+      "body": "This metadata remover is for people preparing a picture to share who want to inspect privacy-related information first. Select one image and the page reads the file locally to identify fields it can recognize. The result is a report of detected metadata, not a promise that every format or every embedded field is understood.",
+      "steps": [
+        {
+          "title": "Choose a picture",
+          "body": "Pick the image you intend to share. The browser reads the selected file so the tool can inspect its image metadata; no upload is part of the intended processing path."
+        },
+        {
+          "title": "Review what appears",
+          "body": "Look for photo metadata such as camera details or EXIF data. GPS location may be present in a file, but detection depends on what the browser tool can read; an absent listing is not proof that no location information exists."
+        },
+        {
+          "title": "Make a separate copy",
+          "body": "Request a cleaned copy only after reviewing the detected fields. The intended result is a downloadable copy, leaving the original file untouched. Check that the downloaded image opens and inspect it again before sharing."
+        },
+        {
+          "title": "Check the boundary",
+          "body": "Image formats can store information in different places. The tool should identify what it actually read and what it actually removed; if a field is not confirmed in the result, do not treat it as cleared."
+        }
+      ]
+    },
+    {
+      "id": "privacy-limits",
+      "title": "What image privacy cleanup can and cannot show",
+      "body": "Removing metadata can reduce information carried in a picture, but it cannot guarantee privacy or erase details visible in the pixels. Treat the result as a practical check of reported metadata fields, not a complete privacy audit.",
+      "items": [
+        {
+          "title": "Location information",
+          "body": "A GPS location field can reveal where a picture was recorded. Review any detected location-related entry and verify the exported copy independently before posting it."
+        },
+        {
+          "title": "Visible image content",
+          "body": "Faces, signs, reflections, screens and recognizable places remain part of the image itself. Metadata cleanup does not blur, crop or conceal those visual details."
+        },
+        {
+          "title": "Other embedded information",
+          "body": "A file may contain fields the tool does not recognize or remove. Do not assume that every comment, profile, edit history or application-specific value has been cleared."
+        },
+        {
+          "title": "Original and copy",
+          "body": "Keep the original file if you may need it later. Compare the downloaded copy with the report, and open it in the destination app because services may transform images during upload."
+        }
+      ]
+    },
+    {
+      "id": "use-it-carefully",
+      "title": "Before sharing a cleaned image",
+      "body": "Use the report to decide whether the copy is suitable for your purpose, then verify it in the app or workflow where you plan to share it. The page does not certify a file as anonymous or safe for every use.",
+      "items": [
+        {
+          "title": "Keep context in mind",
+          "body": "A caption, filename, account profile or surrounding post can disclose information even when selected metadata fields are absent."
+        },
+        {
+          "title": "Ask about a result",
+          "body": "If a result looks wrong, write through the [contact form](/contact/) and include the file format, the field shown, and what you expected the copy to contain."
+        },
+        {
+          "title": "Understand local handling",
+          "body": "Local processing means the selected image is handled by the browser for this task. It is not a guarantee about other browser extensions, device backups, screenshots or copies you make elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "try-the-tool",
+      "title": "Check an image now",
+      "body": "Choose a picture to inspect its reported metadata fields and decide whether to export a separate copy.",
+      "items": [
+        {
+          "title": "Start with the file",
+          "body": "Use the image checker at the top of this page; no account is needed for this local tool."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool remove every kind of image metadata?",
+      "answer": "No. It can only report and remove fields supported by the implemented processing path. Review the displayed result and verify the downloaded copy; unknown or unsupported fields may remain."
+    },
+    {
+      "question": "Will removing metadata hide information visible in the picture?",
+      "answer": "No. Metadata cleanup does not change visible pixels, so faces, signs, landmarks and other visual clues remain. Review the image itself before sharing."
+    },
+    {
+      "question": "Does the original image change?",
+      "answer": "The intended workflow creates a separate download copy rather than overwriting the selected original. Keep the original until you have opened and checked the new copy."
+    },
+    {
+      "question": "What should I do if a location field still appears?",
+      "answer": "Do not share the copy on the assumption that the field is gone. Check the result and contact the site with the format, the field reported and the outcome you expected."
+    },
+    {
+      "question": "Does a missing GPS entry prove the image has no location information?",
+      "answer": "No. A missing entry can mean the tool did not find a readable field; it is not proof that every possible location clue is absent. Visible content and other file information need separate review."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://site.example/#application",
+    "name": "MetadataRemover.Online",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any device with a compatible web browser",
+    "description": "A browser-based tool for inspecting image metadata and creating a separate cleaned copy."
+  }
+}

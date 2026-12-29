@@ -1,0 +1,16 @@
+{
+  "name": "MetadataRemover.Online",
+  "short_name": "MetadataRemover.Online",
+  "description": "Check image privacy metadata, create a cleaned copy in your browser, and keep the original unchanged. Supported formats and limits are stated clearly.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
