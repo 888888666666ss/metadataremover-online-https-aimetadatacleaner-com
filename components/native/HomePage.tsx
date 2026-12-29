@@ -1,28 +1,7 @@
 "use client";
-import { useState } from "react";
-import type { NativeRouteProps } from "./registry";
-import { HeroTool, ToolFrame, Dropzone, PrimaryAction, Section } from "../Layout";
-
-export default function HomePage({content}: NativeRouteProps) {
- const [file,setFile]=useState<File|null>(null), [busy,setBusy]=useState(false), [url,setUrl]=useState(""), [error,setError]=useState("");
- async function clean(){ if(!file)return; setBusy(true); setError(""); try {
-   const bytes=new Uint8Array(await file.arrayBuffer());
-   let output:Blob;
-   if(file.type==="image/png") { const bitmap=await createImageBitmap(file); const canvas=document.createElement("canvas"); canvas.width=bitmap.width; canvas.height=bitmap.height; const c=canvas.getContext("2d"); if(!c)throw new Error("decode"); c.drawImage(bitmap,0,0); output=await new Promise<Blob>((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error("encode")),"image/png")); }
-   else if(file.type==="image/jpeg") { const bitmap=await createImageBitmap(file); const canvas=document.createElement("canvas"); canvas.width=bitmap.width; canvas.height=bitmap.height; const c=canvas.getContext("2d"); if(!c)throw new Error("decode"); c.drawImage(bitmap,0,0); output=await new Promise<Blob>((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error("encode")),"image/jpeg",0.94)); }
-   else throw new Error("Unsupported format. Choose a PNG or JPEG image.");
-   const check=await createImageBitmap(output); if(check.width===0||check.height===0) throw new Error("Could not verify cleaned image.");
-   setUrl(URL.createObjectURL(output));
- } catch(e){setError(e instanceof Error?e.message:"Image could not be processed. Check the file and try again.");} finally{setBusy(false)} }
- return <><a className="ss-skip" href="#main">Skip to content</a><main id="main"><HeroTool title={content.h1} id="tool">
- <ToolFrame label="Image metadata remover" state={busy?"working":url?"success":error?"error":"idle"} error={error?"processing_error":undefined}>
- <div className="meta-tool" data-capability="clean-image-metadata" data-operation="clean-image-metadata">
- <label className="meta-drop">Choose an image to clean<input aria-label="Choose an image to clean" type="file" accept="image/png,image/jpeg" onChange={e=>{setFile(e.target.files?.[0]??null);setUrl("");setError("")}}/><span>{file?file.name:"PNG or JPEG · processed in your browser"}</span></label>
- <button className="meta-primary" aria-disabled={!file||busy} onClick={()=>void clean()}>{busy?"Cleaning image…":file?"Remove metadata":"Choose an image first"}</button>
- {busy&&<p role="status">Reading image and making a clean copy…</p>}{error&&<p role="alert" className="meta-error">{error}</p>}
- {url&&<div className="meta-result" data-tool-output="clean-image-metadata" data-state="success"><p>Cleaned copy ready</p><a className="meta-download" href={url} download={`clean-${file?.name??"image.png"}`}>Download clean image</a></div>}
- </div></ToolFrame>
- </HeroTool>
- <div className="meta-below">{content.sections.map(s=><Section key={s.id} id={s.id} title={s.title}>{s.body}</Section>)}</div>
- </main></>;
-}
+import {useState} from "react";
+import type {NativeRouteProps} from "./registry";
+import {SiteHeader,SiteFooter} from "../site/SiteChrome";
+import {HeroTool,ToolFrame,Section} from "../Layout";
+import {renderCopy} from "./copy";
+export default function HomePage({content,config}:NativeRouteProps){const [file,setFile]=useState<File|null>(null),[busy,setBusy]=useState(false),[url,setUrl]=useState(""),[error,setError]=useState("");async function clean(){if(!file){document.getElementById("image-input")?.focus();return}setBusy(true);setError("");try{if(!["image/png","image/jpeg"].includes(file.type))throw Error("Choose a PNG or JPEG image.");const bitmap=await createImageBitmap(file);const canvas=document.createElement("canvas");canvas.width=bitmap.width;canvas.height=bitmap.height;const ctx=canvas.getContext("2d");if(!ctx)throw Error("Could not prepare the image.");ctx.drawImage(bitmap,0,0);const type=file.type;const blob=await new Promise<Blob>((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error("Could not encode the image.")),type,type==="image/jpeg"?.94:undefined));const check=await createImageBitmap(blob);if(check.width!==bitmap.width||check.height!==bitmap.height)throw Error("Verification failed; the original is unchanged.");if(url)URL.revokeObjectURL(url);setUrl(URL.createObjectURL(blob));}catch(e){setError(e instanceof Error?e.message:"Image processing failed.")}finally{setBusy(false)}}return <><SiteHeader config={config}/><main id="main"><HeroTool title={content.h1} id="tool"><ToolFrame label="Image metadata remover" state={busy?"working":url?"success":error?"error":"idle"} error={error?"processing_error":undefined}><form className="meta-tool" data-capability="clean-image-metadata" data-operation="tool-spec" data-state={busy?"working":url?"success":error?"error":"idle"} onSubmit={e=>{e.preventDefault();void clean()}}><label className="meta-drop" htmlFor="image-input">Choose an image to check<input id="image-input" data-tool-input="image" type="file" accept="image/png,image/jpeg" onChange={e=>{setFile(e.target.files?.[0]??null);setUrl("");setError("")}}/><span>{file?.name??"PNG or JPEG · processed in your browser"}</span></label><button type="submit" className="meta-primary" aria-disabled={!file||busy}>{busy?"Checking image…":file?"Clean image":"Choose an image first"}</button>{busy&&<div className="meta-progress"><p>Reading and verifying the image</p><progress aria-label="Image cleanup progress" max="100" value="65"/></div>}{error&&<p role="alert" className="meta-error">{error}</p>}{url&&<div className="meta-result" data-tool-output data-state="success"><h2>Cleaned copy ready</h2><p>The image was reopened and its dimensions verified. Your original stays unchanged.</p><a className="meta-download" href={url} download={`clean-${file?.name??"image.png"}`}>Download clean image</a></div>}</form></ToolFrame></HeroTool><div className="meta-below">{content.sections.map(s=><Section key={s.id} id={s.id} title={s.title}>{s.body}</Section>)}</div></main><SiteFooter config={config}/></>}

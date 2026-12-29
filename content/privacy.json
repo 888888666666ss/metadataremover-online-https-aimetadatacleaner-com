@@ -36,6 +36,11 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job, such as whether the tool was used; it does not include the image itself."
+    },
+    {
       "id": "your-requests",
       "title": "Privacy requests",
       "body": "For a privacy question or request, use the [contact form](/contact/) and describe what you want reviewed. Avoid including a private image or details that are not needed to understand the request."

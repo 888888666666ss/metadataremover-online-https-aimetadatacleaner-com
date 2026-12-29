@@ -1,14 +1,14 @@
 {
-  "title": "Cookie Notice | MetadataRemover.Online",
-  "description": "See what cookies MetadataRemover.Online uses, why essential cookies may be needed, and how to clear them.",
-  "h1": "Cookie notice",
-  "heroText": "MetadataRemover.Online does not use advertising or tracking cookies. Any cookie used is limited to what the page needs to work.",
+  "title": "Cookie Policy — MetadataRemover.Online",
+  "description": "Cookie Policy for MetadataRemover.Online: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for MetadataRemover.Online. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookie-categories",
-      "title": "Cookie categories",
-      "body": "The site uses no advertising or tracking cookies. A cookie may be used only when needed for the page's basic operation; it is not used to build an advertising profile.",
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are added, this policy will be updated before they are used.",
       "items": [
         {
           "title": "Essential operation",
@@ -30,7 +30,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Notice | MetadataRemover.Online",
-    "url": "https://site.example/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-29"
   }
 }
